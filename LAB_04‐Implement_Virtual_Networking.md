@@ -32,6 +32,7 @@
 * 검색 > “공용 IP”를 선택해서 해당 이름으로 미리 생성
 
 > az104-04-pip0
+
 > az104-04-pip1
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/a0ab2235-b2ae-4692-8154-9561f344f474)
