@@ -19,11 +19,50 @@
 * 구독이 관리그룹으로 안넘어가기 때문에 이부분은 넘어간다.
 * ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/1266d5da-d120-4877-8424-605f2764dd01)
 
-# 연습 1 – 작업 2 - 1번, 2
+# 연습 1 – 작업 2 - 1번, 2번
 * 1번 – 아래파일을 메모장에서 열기
 > \Allfiles\Labs\02\az104-02a-customRoleDefinition.json
 * 2번 – 아래 위치를 잘보고 수정하기
 * ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/84b1bd17-db83-4b8b-b092-597813a5e1b9)
+
+# 연습 1 – 작업 2 - 3번, 4번
+* CloudShell열기
+* ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/a5e1b6f7-4782-4f98-a432-863762626b85)
+* ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/0c15bddd-0811-49c1-a6e7-a28e97e0e2e8)
+
+# 연습 1 – 작업 2 - 5번
+* 좀전에 편집한 json파일을 클라우드셀로 업로드 하기
+* ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/63dd59b8-011d-4ba4-811c-2e5d316b80ce)
+
+# 연습 1 – 작업 3 - 2번
+* az104-02-aaduserXXXXXX 사용자가 이미 만들어져 있음. 
+* 해당 사용자를 사용하기만 하면 됨.
+* ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/f6dfc5d5-fd08-4768-a89f-517e5b0af480)
+
+# 연습 1 – 작업 3 - 3번
+* 관리그룹 말고 구독을 선택
+* ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/3c10ead8-fa45-4ca2-ad09-bbe1de74867c)
+
+# 연습 1 – 작업 3 - 4번
+* 추가된 역할이 나타나는데 시간이 좀 걸릴수 있음
+* "Support Request Contributor (CustomXXXXXXXX)" 로 검색
+* ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/daf0cc25-aea7-447f-851c-424f8742886b)
+
+# 연습 1 – 작업 3 - 5번
+* “자료”탭에 해당 az104-02XXXX로 시작한 계정이 있음. 
+* 검색 추가.
+* ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/c7a4e39c-3154-4a6b-bdf7-33dcdf4de111)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
