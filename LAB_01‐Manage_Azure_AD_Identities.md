@@ -34,6 +34,25 @@
 # 연습 1 - 작업 3 - 3번
 * ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/a0f3d2c1-f42c-4afc-91d0-2c50692f40fd)
 
+# 연습 1 - 작업 4 - 4번
+* 현재 작업 테넌트를 잘 확인한다.
+* ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/7f278aa9-4f3d-4911-865f-ef3581d2f563)
+
+# 연습 1 - 작업 4 - 6번
+* 현재 작업 테넌트를 잘 확인한다.
+* ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/7e8e3d81-9b5f-4641-a8e5-d3a23e67429d)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/95968ea2-66fe-4827-a88e-983862cd01e7)
+
+
+# 연습 1 - 작업 4 - 10번
+* 할당을 통해서 그룹에 추가한다.
+* ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/cfafd7b0-dd76-48cf-b47e-9ee4a73af74e)
+
+
+
+
+
 
 
 
