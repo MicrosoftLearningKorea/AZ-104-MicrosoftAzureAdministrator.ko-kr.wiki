@@ -17,3 +17,4 @@
 
 [랩 02a - 구독 및 RBAC 관리](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_02a_Manage_Subscriptions_and_RBAC)
 
+[랩 02b - Azure Policy를 통한 거버넌스 관리](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_02b%E2%80%90Manage_Governance_via_Azure_Policy)
