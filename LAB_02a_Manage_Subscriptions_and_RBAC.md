@@ -71,6 +71,9 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/fb971f9d-9147-483a-853a-6182f560256c)
 
 
+# 연습 1 – 작업 3 - 10번
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/4e414d14-3183-4295-a2f4-64fa16ab8adc)
 
 
 
