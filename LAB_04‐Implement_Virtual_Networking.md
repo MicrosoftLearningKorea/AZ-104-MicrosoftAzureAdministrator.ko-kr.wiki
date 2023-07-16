@@ -38,6 +38,11 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/a0ab2235-b2ae-4692-8154-9561f344f474)
 
 
+# 연습 1 – 작업 4 - 10
+* 번역이 약간 틀림. 아래 그림 참조.
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/c81ff0f5-4f17-4e8e-acaf-73f1bbc99513)
+
 
 
 
