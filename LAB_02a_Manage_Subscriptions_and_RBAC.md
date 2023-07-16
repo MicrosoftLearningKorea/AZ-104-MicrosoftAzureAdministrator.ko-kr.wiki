@@ -1,0 +1,1 @@
+[LAB_02a_Manage_Subscriptions_and_RBAC](https://github.com/MicrosoftLearning/AZ-104-MicrosoftAzureAdministrator.ko-kr/blob/main/Instructions/Labs/LAB_02a_Manage_Subscriptions_and_RBAC.md)
