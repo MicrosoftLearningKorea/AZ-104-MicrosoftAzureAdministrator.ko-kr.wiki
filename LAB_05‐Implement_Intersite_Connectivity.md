@@ -24,7 +24,7 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/8d03fd12-e030-43ce-9309-c00bbbcbe640)
 
 
-# 연습 1 – 작업 2 - 5번, 7번, 10
+# 연습 1 – 작업 2 - 5번, 7번, 10번
 * 피어링 설정을 포탈에서 설정하거나,
 * 혹은, 피어링 설정에서 가상네트워크가 리스트업 안되는 경우에는 스크립트를 실행해서 구성한다.
 * (둘중에 하나만 하면 됨)
