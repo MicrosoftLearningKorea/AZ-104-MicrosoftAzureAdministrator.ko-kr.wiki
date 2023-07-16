@@ -18,3 +18,17 @@
 [랩 02a - 구독 및 RBAC 관리](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_02a_Manage_Subscriptions_and_RBAC)
 
 [랩 02b - Azure Policy를 통한 거버넌스 관리](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_02b%E2%80%90Manage_Governance_via_Azure_Policy)
+
+[랩 03a - Azure Portal을 사용하여 Azure 리소스 관리](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_03a%E2%80%90Manage_Azure_Resources_by_Using_the_Azure_Portal)
+
+[랩 03b - ARM 템플릿을 사용하여 Azure 리소스 관리](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_03b%E2%80%90Manage_Azure_Resources_by_Using_ARM_Templates)
+
+[랩 03c - Azure PowerShell을 사용하여 Azure 리소스 관리](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_03c%E2%80%90Manage_Azure_Resources_by_Using_Azure_PowerShell)
+
+[랩 03d - Azure CLI를 사용하여 Azure 리소스 관리](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_03d%E2%80%90Manage_Azure_Resources_by_Using_Azure_CLI)
+
+[랩 04 - 가상 네트워킹 구현](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_04%E2%80%90Implement_Virtual_Networking)
+
+
+
+
