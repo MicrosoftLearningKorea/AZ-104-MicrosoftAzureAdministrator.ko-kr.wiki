@@ -29,6 +29,28 @@
 
 [랩 04 - 가상 네트워킹 구현](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_04%E2%80%90Implement_Virtual_Networking)
 
+[랩 05 - 사이트 간 연결 구현](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_05%E2%80%90Implement_Intersite_Connectivity)
+
+[랩 06 - 트래픽 관리 구현](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_06%E2%80%90Implement_Network_Traffic_Management)
+
+[랩 07 - Azure Storage 관리](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_07%E2%80%90Manage_Azure_Storage)
+
+[랩 08 - 가상 머신 관리](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_08%E2%80%90Manage_Virtual_Machines)
+
+[랩 09a - 웹앱 구현](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_09a%E2%80%90Implement_Web_Apps)
+
+[랩 09b - Azure Container Instances 구현](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_09b%E2%80%90Implement_Azure_Container_Instances)
+
+[랩 09c - Azure Kubernetes Service 구현](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_09c%E2%80%90Implement_Azure_Kubernetes_Service)
+
+[랩 10 - 가상 머신 백업](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_10%E2%80%90Implement_Data_Protection)
+
+[랩 11 - 모니터링 구현](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_11%E2%80%90Implement_Monitoring)
+
+
+
+
+
 
 
 
