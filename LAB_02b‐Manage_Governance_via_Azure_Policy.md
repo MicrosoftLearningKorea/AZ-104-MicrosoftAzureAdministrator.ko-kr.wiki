@@ -21,13 +21,13 @@
 
 # 연습 1 – 작업 3 - 5번
 * “누락된 경우 리소스 그룹에서 태그 상속” 정책이 없음.
-* $\color{red}{**“없는 경우 리소스 그룹에서 태그 상속“**}$ 으로 수정해서 검색할것.
-
-**$\color{red}{없는 경우 리소스 그룹에서 태그 상속}$**
-$\color{color-code}{your-text-here}$
+* **“없는 경우 리소스 그룹에서 태그 상속“** 으로 수정해서 검색할것.
 
 # 연습 1 – 작업 3 - 7번
+* 태그 이름 : role
+
 # 연습 1 – 작업 3 - 8번
 
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/16930408-0603-4a6d-a9a9-eb4c59789a06)
 
 
