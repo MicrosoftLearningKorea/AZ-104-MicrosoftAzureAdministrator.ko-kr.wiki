@@ -1,4 +1,4 @@
-# [랩 01: 역할 기반 액세스 제어](https://github.com/MicrosoftLearning/AZ-104-MicrosoftAzureAdministrator.ko-kr/blob/main/Instructions/Labs/LAB_01-Manage_Azure_AD_Identities.md)
+# [랩 01 - Azure Active Directory ID 관리](https://github.com/MicrosoftLearning/AZ-104-MicrosoftAzureAdministrator.ko-kr/blob/main/Instructions/Labs/LAB_01-Manage_Azure_AD_Identities.md)
 
 # 연습 1 - 작업 1 - 7번, 15번
 * 직함을 영어로 입력할것
