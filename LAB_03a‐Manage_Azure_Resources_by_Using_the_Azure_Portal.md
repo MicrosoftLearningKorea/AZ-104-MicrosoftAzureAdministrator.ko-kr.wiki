@@ -4,3 +4,8 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/18895604-cf5e-4122-a1af-2ce0ceb59f77)
 
+
+# 연습 1 - 작업 3 - 4번
+* "리소스 이동" 메뉴
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/182f001e-4700-45a6-b49f-65415262756a)
