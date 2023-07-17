@@ -38,6 +38,43 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/8590b15e-579e-4b86-8218-0c1df5bc9aae)
 
 
+# 연습 1 – 작업 5 - 2번,3번,4번
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/15063a64-95cf-4379-9993-cf6b0ffcb222)
+
+# 연습 1 – 작업 6 - 1번
+* 스케일 아웃(App Service 요금제) 메뉴 선택
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/78da892c-bf52-4dd3-b456-24ebcd70dfe6)
+
+# 연습 1 – 작업 6 - 1번,2번,3번,4번
+* “매트릭에 따라 스케일링“  “메트릭 기준 크기 조정＂
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/dde39ec4-7dd7-4129-bc7a-c87cfb2cfa38)
+
+# 연습 1 – 작업 6 - 9번
+* 리소스 그룹 명을 실제 이름을 수정할 것
+> “az104-09a-rg1” --> “az104-09a-rg1-XXXXXX”
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/947ff9c4-590e-472a-a84c-6b06b00f0263)
+
+# 연습 1 – 작업 6 - 11번,12번,13번
+* 2증가하기까지 시간이 소요됨.
+* (시간이 너무 걸리면 그냥 마무리…)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/8a67cb21-5f62-4791-9da4-2dd9ef1f5a10)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
