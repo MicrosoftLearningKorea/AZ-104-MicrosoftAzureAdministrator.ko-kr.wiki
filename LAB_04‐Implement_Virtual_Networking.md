@@ -26,7 +26,7 @@
 > az vm list-skus --location eastus -o table --query "[? contains(name,'Standard_D2s')].name"
 
 
-# 연습 1 – 작업 3
+# 연습 1 – 작업 3 - 1번
 * 공용IP “새로만들기” 버튼이 없음
 * 메뉴얼하게 공용IP를 생성후에 선택해준다.
 * 검색 > “공용 IP”를 선택해서 해당 이름으로 미리 생성
