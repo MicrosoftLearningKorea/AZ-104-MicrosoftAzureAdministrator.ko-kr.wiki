@@ -1,5 +1,10 @@
 # [랩 01 - Azure Active Directory ID 관리](https://github.com/MicrosoftLearning/AZ-104-MicrosoftAzureAdministrator.ko-kr/blob/main/Instructions/Labs/LAB_01-Manage_Azure_AD_Identities.md)
 
+# 지시사항 - 5번
+* 테넌트 만들기
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/5c669076-b76c-4b83-ba75-970f174b7fc1)
+
+
 # 연습 1 - 작업 1 - 7번, 15번
 * 직함을 영어로 입력할것
 * **모든 입력에서 한글로 입력하는 경우는 없음**
