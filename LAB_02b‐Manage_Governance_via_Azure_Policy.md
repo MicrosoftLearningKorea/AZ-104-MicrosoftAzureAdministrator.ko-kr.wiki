@@ -10,8 +10,8 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/f1c2d33d-f8d1-47db-80af-03b7760c74be)
 
 # 연습 1 – 작업 2 - 6번
-* 영문 "Require a tag and its value on resources"
-* 한글 "리소스에 태그 및 값 필요"
+* 영문 **"Require a tag and its value on resources"**
+* 한글 **"리소스에 태그 및 값 필요"**
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/2bc7ab6b-2e44-4d76-81eb-da80c041ffe3)
 
@@ -24,7 +24,7 @@
 # 연습 1 – 작업 3 - 5번
 * “누락된 경우 리소스 그룹에서 태그 상속” 정책이 없음.
 * 한글 **“없는 경우 리소스 그룹에서 태그 상속“** 
-* 영문 **Inherit a tag from the resource group if missing** 으로 검색할 것.
+* 영문 **“Inherit a tag from the resource group if missing“** 으로 검색할 것.
 
 # 연습 1 – 작업 3 - 7번
 * 태그 이름 : role
