@@ -11,6 +11,7 @@
 
 # 연습 1 – 작업 2 - 6번
 * 영문 "Require a tag and its value on resources"
+* 한글 "리소스에 태그 및 값 필요"
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/2bc7ab6b-2e44-4d76-81eb-da80c041ffe3)
 
