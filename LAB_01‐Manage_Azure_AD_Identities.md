@@ -14,13 +14,13 @@
 * ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/3658d618-29af-4b75-8a02-cd84ec83af4c)
 
 
-# 연습 1 - 작업 2 - 3번
+# 연습 1 - 작업 2 - 7번
 * 그룹이름을 영어로 만들 것
 * IT Cloud Manager
 * ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/bf5723b6-288e-4745-9a1b-a6b035196374)
 * ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/5c16af49-b74b-4968-9abe-b6a5f7a91a3f)
 
-# 연습 1 - 작업 2 - 7번
+# 연습 1 - 작업 2 - 11번
 * 그룹이름을 영어로 만들 것
 * IT System Manager
 * ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/b89a6565-c144-4199-a60f-157e7dbe019c)
@@ -31,7 +31,7 @@
 * IT Lab Manager
 * ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/5ae3c837-90e5-4fbf-bbb6-3100cd95cf54)
 
-# 연습 1 - 작업 2 - 13번
+# 연습 1 - 작업 2 - 15번
 * 영어로 검색할것
 * IT Lab Manager, IT System Manager
 * ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/c233a8fc-20b3-490c-88b6-d5fcc3d77a6e)
