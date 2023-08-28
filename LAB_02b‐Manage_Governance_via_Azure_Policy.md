@@ -10,6 +10,7 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/f1c2d33d-f8d1-47db-80af-03b7760c74be)
 
 # 연습 1 – 작업 2 - 6번
+* 영문 "Require a tag and its value on resources"
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/2bc7ab6b-2e44-4d76-81eb-da80c041ffe3)
 
