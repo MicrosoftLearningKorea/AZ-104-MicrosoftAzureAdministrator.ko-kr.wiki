@@ -17,7 +17,7 @@
 
 > $location2 = 'westus'
 
-> $rgName = 'az104-05-rg1-lod28725303’ <-- 기존 두번째 리소스그룹명사용
+> $rgName = 'az104-05-rg1-lod28725303’ <-- 기존 리소스그룹명사용
 
 > New-AzResourceGroup -Name $rgName -Location $location1 <-- 실행 불필요
 
