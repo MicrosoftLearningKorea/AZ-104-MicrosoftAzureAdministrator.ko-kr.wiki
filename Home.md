@@ -43,6 +43,8 @@
 
 [랩 09c - Azure Kubernetes Service 구현](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_09c%E2%80%90Implement_Azure_Kubernetes_Service)
 
+[랩 09c: Azure Container Apps 구현](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_09c%E2%80%90Implement%E2%80%90Azure%E2%80%90Container%E2%80%90Apps)
+
 [랩 10 - 가상 머신 백업](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_10%E2%80%90Implement_Data_Protection)
 
 [랩 11 - 모니터링 구현](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/wiki/LAB_11%E2%80%90Implement_Monitoring)
