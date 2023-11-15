@@ -9,7 +9,7 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/8e128bea-0f6d-411e-a299-57b7c0cbc4be)
 
-# 지시사항 - "환경 만들기" 1번 ~ 6번
+# 지시사항 - "환경 만들기"
 * 나머진 기본값으로
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/f4e866ed-b6a6-41a7-a4b5-ef7cbcee6099)
 
