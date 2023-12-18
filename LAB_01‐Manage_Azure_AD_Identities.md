@@ -4,6 +4,12 @@
 * 테넌트 만들기
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/5c669076-b76c-4b83-ba75-970f174b7fc1)
 
+
+* 라이센스 활성화가 안됨(2023-12-18)
+* 라이센스를 요구하는 시나리오(동적쿼리를 이용한 그룹)는 스킵하기
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/7e0ad9c8-0584-422a-8efb-3f270688090a)
+
+
 # 연습 1 - 작업 1 - 5번
 * 속성 편집 설정에서 필히 미국으로 지정해야 함.
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/2ddedd56-ecd0-45b4-be30-d3713b6b997c)
