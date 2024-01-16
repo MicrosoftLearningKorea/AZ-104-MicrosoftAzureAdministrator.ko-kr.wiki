@@ -37,11 +37,20 @@
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/a0ab2235-b2ae-4692-8154-9561f344f474)
 
+# 연습 1 – 작업 3 - 15번
+* 공용IP선택시 오류시 CloudShell에서 다음 명령으로 수동으로 설정하기
+'''
+az network nic ip-config update --name ipconfig1 --nic-name az104-04-nic0 --resource-group az104-04-rg1 --public-ip-address az104-04-pip0
+
+az network nic ip-config update --name ipconfig1 --nic-name az104-04-nic1 --resource-group az104-04-rg1 --public-ip-address az104-04-pip1
+'''
+
 
 # 연습 1 – 작업 4 - 10
 * 번역이 약간 틀림. 아래 그림 참조.
 
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/c81ff0f5-4f17-4e8e-acaf-73f1bbc99513)
+
 
 
 
