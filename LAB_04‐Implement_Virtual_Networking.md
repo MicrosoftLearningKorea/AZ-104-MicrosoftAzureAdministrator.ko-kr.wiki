@@ -43,7 +43,6 @@
 > az network nic ip-config update --name ipconfig1 --nic-name az104-04-nic0 --resource-group az104-04-rg1 --public-ip-address az104-04-pip0
 
 > az network nic ip-config update --name ipconfig1 --nic-name az104-04-nic1 --resource-group az104-04-rg1 --public-ip-address az104-04-pip1
-'''
 
 
 # 연습 1 – 작업 4 - 10
