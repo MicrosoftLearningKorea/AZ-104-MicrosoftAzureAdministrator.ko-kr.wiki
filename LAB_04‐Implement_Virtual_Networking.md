@@ -49,6 +49,9 @@ az network nic ip-config update --name ipconfig1 --nic-name az104-04-nic1 --reso
 ~~~
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/eb413608-8b58-4d0c-b9ec-b5345e5c859c)
 
+* 또는 아래 그림처럼 az104-04-pip0 에서 상단에 "연결"메뉴로 연결을 해본다.
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/10005e1b-5890-48f8-8e45-7fb21e38bb91)
+
 
 
 # 연습 1 – 작업 4 - 10
