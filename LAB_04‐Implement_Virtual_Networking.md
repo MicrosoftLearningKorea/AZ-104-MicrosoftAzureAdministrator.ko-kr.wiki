@@ -41,16 +41,18 @@ az104-04-pip1
 * 2번을 클릭해서 새로 공용IP생성시에,, 
 * 아래와 1번과 같은 오류가 발생시에,
 * 공용IP선택시 DNS관련 오류시 
-* CloudShell에서 다음 명령으로 수동으로 설정한다.
+
+* 아래 그림처럼 az104-04-pip0 에서 상단에 "연결"메뉴로 연결을 해본다.   
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/10005e1b-5890-48f8-8e45-7fb21e38bb91)
+
+
+* 또는 CloudShell에서 다음 명령으로 수동으로 설정한다.
 ~~~
 az network nic ip-config update --name ipconfig1 --nic-name az104-04-nic0 --resource-group az104-04-rg1 --public-ip-address az104-04-pip0
 
 az network nic ip-config update --name ipconfig1 --nic-name az104-04-nic1 --resource-group az104-04-rg1 --public-ip-address az104-04-pip1
 ~~~
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/eb413608-8b58-4d0c-b9ec-b5345e5c859c)
-
-* 또는 아래 그림처럼 az104-04-pip0 에서 상단에 "연결"메뉴로 연결을 해본다.
-![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/10005e1b-5890-48f8-8e45-7fb21e38bb91)
 
 
 
