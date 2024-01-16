@@ -27,7 +27,7 @@
 
 
 # 연습 1 – 작업 3 - 1번
-* 공용IP “새로만들기” 버튼이 없음
+* 만약 공용IP “새로만들기” 버튼이 없다면,,
 * 메뉴얼하게 공용IP를 생성후에 선택해준다.
 * 검색 > “공용 IP”를 선택해서 해당 이름으로 미리 생성
 
@@ -38,11 +38,17 @@
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/a0ab2235-b2ae-4692-8154-9561f344f474)
 
 # 연습 1 – 작업 3 - 15번
-* 공용IP선택시 오류시 CloudShell에서 다음 명령으로 수동으로 설정하기
+* 2번을 클릭해서 새로 공용IP생성시에,, 
+* 아래와 1번과 같은 오류가 발생시에,
+* 공용IP선택시 DNS관련 오류시 
+* CloudShell에서 다음 명령으로 수동으로 설정한다.
 
 > az network nic ip-config update --name ipconfig1 --nic-name az104-04-nic0 --resource-group az104-04-rg1 --public-ip-address az104-04-pip0
 
 > az network nic ip-config update --name ipconfig1 --nic-name az104-04-nic1 --resource-group az104-04-rg1 --public-ip-address az104-04-pip1
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/eb413608-8b58-4d0c-b9ec-b5345e5c859c)
+
 
 
 # 연습 1 – 작업 4 - 10
