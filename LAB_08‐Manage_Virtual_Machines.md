@@ -18,8 +18,10 @@
 
 # 연습 1 – 작업 1 - 9번
 * 부트 진단 --> Boot diagnositcs  (두번째 항목 선택)
-
+* 아래그림처럼 실습 ID를 맞춰서 이름을 수정할것.
 ![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/00367b9d-2ad8-43f4-8673-cd876c18377e)
+
+![image](https://github.com/MicrosoftLearningKorea/AZ-104-MicrosoftAzureAdministrator.ko-kr/assets/24690076/2798f0e4-f71d-4339-8be3-ae38afb2c6c4)
 
 
 # 연습 1 – 작업 1 - 12번
